@@ -1,0 +1,207 @@
+
+/* =========================
+   1. General Styles
+========================= */
+
+body {
+    background-color: #F5F7FB;
+    font-family: Arial, sans-serif;
+    color: #263448;
+    margin: 0;
+}
+
+
+/* =========================
+   2. Navigation Bar
+========================= */
+
+.navbar {
+    background-color: #24344D;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #E0E7F0 !important;
+}
+
+.nav-link:hover {
+    color: white !important;
+}
+
+
+/* =========================
+   3. Hero Section
+========================= */
+
+.hero-section {
+    background-color: #EAF0F8;
+    padding: 65px 20px;
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #24344D;
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    color: #64748B;
+}
+
+
+/* =========================
+   4. Main Cards
+========================= */
+
+.main-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-body {
+    padding: 28px;
+}
+
+.card h3 {
+    font-weight: bold;
+    color: #24344D;
+}
+
+
+/* =========================
+   5. Prompt Input
+========================= */
+
+textarea.form-control {
+    min-height: 180px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #D5DCE7;
+    font-size: 15px;
+    resize: vertical;
+}
+
+textarea.form-control:focus {
+    border-color: #5279AA;
+    box-shadow: 0 0 0 3px rgba(82, 121, 170, 0.15);
+}
+
+
+/* =========================
+   6. Buttons
+========================= */
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #34577F;
+    border-color: #34577F;
+}
+
+.btn-primary:hover {
+    background-color: #243F60;
+    border-color: #243F60;
+}
+
+
+/* =========================
+   7. Metrics Cards
+========================= */
+
+.metric-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    height: 100%;
+}
+
+.metric-card p {
+    color: #718096;
+    margin-bottom: 10px;
+}
+
+.metric-card h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #24344D;
+}
+
+
+/* =========================
+   8. Progress Bar
+========================= */
+
+.progress {
+    height: 8px;
+    border-radius: 10px;
+    background-color: #E5EAF1;
+}
+
+.progress-bar {
+    background-color: #4B82B8;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   9. Diagnostic Results
+========================= */
+
+#resultsContainer .card {
+    border: none;
+    border-left: 4px solid #D9A441;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   10. Footer
+========================= */
+
+footer {
+    background-color: #24344D;
+    color: #E0E7F0;
+    font-size: 13px;
+}
+
+
+/* =========================
+   11. Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 45px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+}
