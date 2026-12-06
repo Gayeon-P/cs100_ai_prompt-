@@ -1,3 +1,26 @@
+AI Tools Used During Development
+
+AI-assisted tools were used to help plan the project and determine the steps needed to complete it. They provided step-by-step guidance throughout the development process, including organizing tasks, writing and reviewing JavaScript, HTML, and CSS, and developing prompt-analysis rules. AI tools also helped generate examples of vague prompts and compare them with clearer, more specific versions. All AI suggestions were reviewed and tested locally before being included in the project.
+
+Testing the Sample Prompts
+
+# Weak Prompt Samples
+
+- `Make it better.`
+- `Explain this.`
+- `I was wondering if you could possibly summarize this article.`
+- `Write a report but make it very short and include all details.`
+- `Give me several interesting examples.`
+
+# Improved Prompt Samples
+
+- `Improve the grammar, clarity, and sentence structure of the following paragraph while preserving its meaning.`
+- `Explain photosynthesis for a middle-school student in three short paragraphs.`
+- `Summarize the article below in five bullet points, with no more than 150 words total.`
+- `Summarize the article below in three paragraphs. Include the main argument, two supporting details, and the conclusion.`
+- `Provide five practical examples of Python list comprehension, with one short explanation for each example.`
+
+
 Category 1: Ambiguity, Vagueness, and Unquantified Modifiers 
     
     Vague expression --> more specific expression: 
